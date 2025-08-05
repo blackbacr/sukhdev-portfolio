@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sukhdev Kumar - Penetration Tester</title>
+<style>
+body { font-family: Arial, sans-serif; background-color: #0d1117; color: #c9d1d9; margin: 0; padding: 0; }
+header { background-color: #161b22; padding: 20px; text-align: center; }
+h1 { margin: 0; font-size: 2em; }
+a { color: #58a6ff; text-decoration: none; }
+section { padding: 20px; max-width: 900px; margin: auto; }
+h2 { border-bottom: 1px solid #30363d; padding-bottom: 5px; }
+.skill-list, .project-list { list-style: none; padding: 0; }
+.skill-list li, .project-list li { margin-bottom: 8px; }
+footer { text-align: center; padding: 20px; background-color: #161b22; font-size: 0.9em; }
+</style>
+</head>
+<body>
+<header>
+    <h1>Sukhdev Kumar</h1>
+    <p>Penetration Tester | Security Consultant | Cybersecurity Trainer</p>
+    <p><a href="mailto:sukhdevkumar234@outlook.com">Email</a> | 
+       <a href="https://www.linkedin.com/in/sukhdevkmr/" target="_blank">LinkedIn</a></p>
+</header>
+
+<section>
+    <h2>About Me</h2>
+    <p>Cybersecurity professional with 8+ years of experience in Vulnerability Assessment & Penetration Testing (VAPT) for web, mobile, APIs, and infrastructure. Proven track record of reducing security risks and improving compliance with ISO 27001, NIST, and CERT-In.</p>
+</section>
+
+<section>
+    <h2>Skills</h2>
+    <ul class="skill-list">
+        <li>Web, Mobile, API, Cloud, Infrastructure Security Testing</li>
+        <li>Burp Suite, Metasploit, Nessus, Nmap, Wireshark, MobSF, Kali Linux</li>
+        <li>ISO 27001, NIST, CERT-In, OWASP Top 10</li>
+        <li>Security Reporting, PoC Creation, Training & Awareness</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Projects</h2>
+    <ul class="project-list">
+        <li><strong>RISL VAPT:</strong> Reduced security risk by 30% through remediation of auth bypass, insecure storage, and API exposure.</li>
+        <li><strong>NEC VAPT:</strong> Strengthened system-wide security posture by 20% through infrastructure & API assessments.</li>
+        <li><strong>IGR J&K VAPT:</strong> Ensured OWASP Top 10 & CERT-In compliance for government website.</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Certifications</h2>
+    <ul class="skill-list">
+        <li>CEH, CCNA, ISO/IEC 27001:2022</li>
+        <li>Sophos Central Endpoint & Server Engineer (Valid till Mar 2025)</li>
+        <li>NSE 1 & NSE 2 Network Security Associate</li>
+        <li>Python Programming, Cyber Threat Intelligence</li>
+    </ul>
+</section>
+
+<footer>
+    &copy; 2025 Sukhdev Kumar | Built with GitHub Pages
+</footer>
+</body>
+</html>
